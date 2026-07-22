@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f9f9f9;
+  --bg-navbar: #ffffffe6;
+  --accent-primary: #f7f2d4;
+  --accent-secondary: #f7f2d4;
+  --accent-glow-p: #f7f2d415;
+  --accent-glow-s: #f7f2d420;
+  --text-primary: #000000;
+  --text-secondary: #6b7280;
+  --text-accent: #000000;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-accent: #f7f2d440;
+}
+
+.dark {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f9f9f9;
+  --bg-navbar: #ffffffe6;
+  --accent-primary: #f7f2d4;
+  --accent-secondary: #f7f2d4;
+  --accent-glow-p: #f7f2d425;
+  --accent-glow-s: #f7f2d420;
+  --text-primary: #000000;
+  --text-secondary: #6b7280;
+  --text-accent: #000000;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-accent: #f7f2d440;
+}
+
+html {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-plus-jakarta), sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: #f7f2d4;
+  color: #000000;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
