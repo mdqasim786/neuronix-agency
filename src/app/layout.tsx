@@ -66,6 +66,7 @@ export default function RootLayout({
           <main>{children}</main>
           <Footer />
         </DrawerProvider>
+        <script src="//code.tidio.co/12sifj9ymt9si0gjycbfqofuzsac5k8s.js" async />
       </body>
     </html>
   );
