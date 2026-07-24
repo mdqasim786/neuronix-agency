@@ -235,6 +235,10 @@ export const faqs = [
     q: "How do we get started?",
     a: "Simply submit the contact form or message us on WhatsApp, and we'll schedule a discovery call to discuss your requirements.",
   },
+  {
+    q: "Can you work with our existing team or tools?",
+    a: "Yes. We integrate with your current stack, collaborate with your in-house team, and adapt to your existing workflows and tooling.",
+  },
 ];
 
 export const processSteps = [

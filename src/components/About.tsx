@@ -1,7 +1,42 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useState, useEffect, useRef } from "react";
+import { motion, useInView } from "framer-motion";
 import Link from "next/link";
+
+function Counter({ target, suffix = "" }: { target: number; suffix?: string }) {
+  const [count, setCount] = useState(0);
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-50px" });
+
+  useEffect(() => {
+    if (!isInView) return;
+
+    let start = 0;
+    const end = target;
+    if (start === end) return;
+
+    const duration = 1200; // 1.2s animation duration
+    const stepTime = Math.max(Math.floor(duration / end), 15);
+
+    const timer = setInterval(() => {
+      start += 1;
+      setCount(Math.min(start, end));
+      if (start >= end) {
+        clearInterval(timer);
+      }
+    }, stepTime);
+
+    return () => clearInterval(timer);
+  }, [isInView, target]);
+
+  return (
+    <span ref={ref} className="font-syne text-2xl font-bold text-[#000000] w-20 inline-block">
+      {count}
+      {suffix}
+    </span>
+  );
+}
 
 export default function About() {
   return (
@@ -28,12 +63,12 @@ export default function About() {
 
             <div className="space-y-4 mb-8">
               {[
-                { label: "Projects Delivered", value: "50+" },
-                { label: "Years of Experience", value: "5+" },
-                { label: "Client Satisfaction", value: "98%" },
+                { label: "Projects Delivered", value: 50, suffix: "+" },
+                { label: "Years of Experience", value: 5, suffix: "+" },
+                { label: "Client Satisfaction", value: 98, suffix: "%" },
               ].map((stat) => (
                 <div key={stat.label} className="flex items-center gap-3">
-                  <span className="font-syne text-2xl font-bold text-[#000000] w-20">{stat.value}</span>
+                  <Counter target={stat.value} suffix={stat.suffix} />
                   <span className="text-[#6B7280] text-sm">{stat.label}</span>
                 </div>
               ))}

@@ -3,6 +3,16 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { services } from "@/lib/data";
+import { Globe2, Search, Bot, Workflow, Palette, ShieldCheck } from "lucide-react";
+
+const serviceIcons = {
+  "web-app": Globe2,
+  seo: Search,
+  "ai-systems": Bot,
+  automation: Workflow,
+  "ui-ux": Palette,
+  support: ShieldCheck,
+};
 
 const containerVariants = {
   hidden: {},
@@ -60,6 +70,15 @@ export default function Services() {
               />
 
               <div className="relative z-10 flex-1 flex flex-col pt-2">
+                {(() => {
+                  const Icon = serviceIcons[service.id as keyof typeof serviceIcons];
+                  return Icon ? (
+                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#F7F2D4] to-[#E8DDB5] flex items-center justify-center text-[#000000] mb-5">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                  ) : null;
+                })()}
+
                 <h3 className="font-syne font-bold text-lg md:text-xl text-[#FFFFFF] mb-3">
                   {service.title}
                 </h3>

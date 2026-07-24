@@ -31,7 +31,7 @@ export default function SectionCTA({
           transition={{ duration: 0.5 }}
           className="max-w-2xl mx-auto text-center"
         >
-          <h2 className="font-syne text-[clamp(28px,4.5vw,44px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#FFFFFF] mb-4">
+          <h2 className="font-syne text-[clamp(26px,4vw,38px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#FFFFFF] mb-4">
             {headline}
           </h2>
           <p className="text-[#9CA3AF] text-base md:text-lg leading-relaxed mb-8">

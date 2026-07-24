@@ -1,6 +1,7 @@
 "use client";
 
 import { testimonials } from "@/lib/data";
+import { Star } from "lucide-react";
 
 const allCards = [...testimonials, ...testimonials];
 
@@ -20,24 +21,41 @@ export default function Testimonials() {
 
       <div className="relative w-full overflow-hidden">
         <div className="flex gap-6 marquee-track">
-          {allCards.map((t, i) => (
-            <div
-              key={i}
-              className="flex-shrink-0 w-[350px] md:w-[400px] bg-white border border-[#000000]/10 rounded-xl px-6 md:px-8 pt-5 pb-3"
-            >
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#F7F2D4] to-[#E8DDB5] flex items-center justify-center text-[#000000] font-bold text-xs mb-3">
-                {t.name.split(" ").map(n => n[0]).join("")}
+          {allCards.map((t, i) => {
+            const logoMap: Record<string, number> = {
+              "Ahmed Raza": 1,
+              "Fatima Khan": 4,
+              "Omar Hassan": 2,
+              "Sara Mahmood": 5,
+              "Bilal Tariq": 3,
+            };
+            const idx = logoMap[t.name] || 1;
+            return (
+              <div
+                key={i}
+                className="flex-shrink-0 w-[350px] md:w-[400px] bg-white border border-[#000000]/10 rounded-xl px-6 md:px-8 pt-5 pb-3"
+              >
+                <img
+                  src={`/clients/client${idx}.png`}
+                  alt={t.company}
+                  className="w-28 h-24 object-contain mb-4"
+                />
+                <div className="flex gap-0.5 mb-3 text-amber-500">
+                  {[...Array(5)].map((_, starIdx) => (
+                    <Star key={starIdx} className="w-4 h-4 fill-current" />
+                  ))}
+                </div>
+                <h3 className="text-base font-bold text-[#000000] mb-1 leading-snug">{t.heading}</h3>
+                <p className="text-[#6B7280] text-sm leading-relaxed mb-3">
+                  &ldquo;{t.body}&rdquo;
+                </p>
+                <div>
+                  <h4 className="font-bold text-[#000000] text-sm">{t.name}</h4>
+                  <p className="text-xs text-[#6B7280]">{t.company}</p>
+                </div>
               </div>
-              <h3 className="text-base font-bold text-[#000000] mb-1 leading-snug">{t.heading}</h3>
-              <p className="text-[#6B7280] text-sm leading-relaxed mb-3">
-                &ldquo;{t.body}&rdquo;
-              </p>
-              <div>
-                <h4 className="font-bold text-[#000000] text-sm">{t.name}</h4>
-                <p className="text-xs text-[#6B7280]">{t.company}</p>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
 

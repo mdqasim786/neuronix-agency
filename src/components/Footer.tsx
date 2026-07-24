@@ -16,7 +16,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-[#000000] border-t border-[#FFFFFF]/10">
       <div className="absolute bottom-0 left-0 right-0 flex items-end justify-center pointer-events-none select-none pb-4">
-        <span className="text-[clamp(4rem,10vw,10rem)] font-syne font-black text-[#FFFFFF]/[0.08] tracking-tighter leading-none max-w-full truncate">
+        <span className="text-[clamp(4rem,10vw,10rem)] font-syne font-black text-[#FFFFFF]/[0.04] tracking-tighter leading-none max-w-full truncate">
           NEURONIX
         </span>
       </div>
@@ -25,7 +25,7 @@ export default function Footer() {
         <div className="flex flex-col lg:flex-row justify-between gap-8 lg:gap-12">
           {/* Brand */}
           <div className="space-y-4">
-            <img src="/logo.webp" alt={siteConfig.name} className="h-20 w-auto -ml-4 md:-ml-6" loading="lazy" />
+            <img src="/logo.webp" alt={siteConfig.name} className="h-28 w-auto -ml-4 md:-ml-6" loading="lazy" />
             <p className="text-sm text-[#9CA3AF] leading-relaxed max-w-xs -ml-2">
               {siteConfig.tagline}
             </p>

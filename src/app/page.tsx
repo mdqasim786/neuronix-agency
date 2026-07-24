@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
-import Marquee from "@/components/Marquee";
+import InteractiveShowcase from "@/components/InteractiveShowcase";
 import About from "@/components/About";
 import Services from "@/components/Services";
 import Testimonials from "@/components/Testimonials";
@@ -22,17 +22,17 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Marquee />
+      <InteractiveShowcase />
       <About />
       <Services />
       <Testimonials />
       <SectionCTA
-        headline="Have a project in mind?"
+        headline="Ready to Build Something That Actually Delivers Results?"
         description="Tell us what you are building, where you need support, and what outcome you want to achieve."
         primaryCta={{ label: "Start a Project", href: "/contact" }}
         secondaryCta={{ label: "Explore Our Services", href: "/services" }}
       />
-      <FAQ max={4} />
+      <FAQ max={5} />
     </>
   );
 }

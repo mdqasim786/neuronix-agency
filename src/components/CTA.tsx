@@ -16,8 +16,8 @@ export default function CTA() {
           <p className="text-[#F7F2D4] font-semibold text-xs tracking-[0.2em] uppercase mb-4">
             Let&apos;s Work Together
           </p>
-          <h2 className="font-syne text-[clamp(28px,4.5vw,44px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#FFFFFF] mb-4">
-            Have a project in mind?
+          <h2 className="font-syne text-[clamp(26px,4vw,38px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#FFFFFF] mb-4">
+            Ready to Build Something That Actually Delivers Results?
           </h2>
           <p className="text-[#9CA3AF] text-base md:text-lg leading-relaxed mb-8">
             Tell us what you are building, where you need support, and what outcome you want to achieve.

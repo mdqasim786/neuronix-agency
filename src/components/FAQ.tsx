@@ -13,7 +13,7 @@ export default function FAQ({ max }: FAQProps) {
   const items = max ? faqs.slice(0, max) : faqs;
 
   return (
-    <section className="relative min-h-screen py-24 md:py-28 overflow-hidden bg-white">
+    <section className="relative py-16 md:py-20 overflow-hidden bg-white">
       <div className="max-w-3xl mx-auto px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
