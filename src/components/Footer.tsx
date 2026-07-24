@@ -15,11 +15,6 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden bg-[#000000] border-t border-[#FFFFFF]/10">
-      <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none">
-        <span className="text-[clamp(6rem,15vw,12rem)] font-syne font-black text-[#FFFFFF]/[0.03] tracking-tighter">
-          {siteConfig.shortName.toUpperCase()}
-        </span>
-      </div>
       <div className="absolute bottom-0 left-0 right-0 flex items-end justify-center pointer-events-none select-none pb-4">
         <span className="text-[clamp(4rem,10vw,10rem)] font-syne font-black text-[#FFFFFF]/[0.08] tracking-tighter leading-none max-w-full truncate">
           NEURONIX

@@ -51,7 +51,9 @@ export default function Services() {
             <motion.div
               key={service.id}
               variants={cardVariants}
-              className="group relative bg-[#000000] border border-[#FFFFFF]/10 rounded-xl p-6 hover:border-[#F7F2D4]/20 transition-all duration-500 hover:-translate-y-0.5 flex flex-col overflow-hidden"
+              className="group relative bg-[#000000] border border-[#FFFFFF]/10 rounded-xl p-6 hover:border-[#F7F2D4]/20 hover:shadow-[0_0_30px_rgba(247,242,212,0.15)] transition-all duration-200 flex flex-col overflow-hidden"
+              whileHover={{ scale: 1.02, y: -4 }}
+              transition={{ duration: 0.2 }}
             >
               <div
                 className={`absolute top-0 left-0 right-0 h-1 rounded-t-xl bg-[#F7F2D4]`}
