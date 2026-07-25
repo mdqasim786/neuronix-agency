@@ -109,6 +109,10 @@ export default function Footer() {
                 {copied === "phone-footer" && <span className="text-[#FFFFFF] text-xs ml-1">Copied!</span>}
               </button>
             </div>
+            <div className="text-sm text-[#9CA3AF]">
+              <span className="text-[#9CA3AF] text-xs">Business Hours:</span>
+              <span className="text-[#FFFFFF] ml-1">Mon – Sat, 8:00 AM – 10:00 PM PKT</span>
+            </div>
           </div>
           <p className="text-xs text-[#9CA3AF]">&copy; {new Date().getFullYear()} {siteConfig.name}</p>
         </div>

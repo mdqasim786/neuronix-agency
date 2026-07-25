@@ -195,7 +195,7 @@ export default function Contact() {
                   type="submit"
                   className="w-full bg-[#F7F2D4] hover:bg-[#E8DDB5] text-[#000000] font-bold py-3.5 rounded-xl text-sm transition-all shadow-lg"
                 >
-                  Send Project Brief
+                  Request Consultation
                 </button>
               </form>
             ) : (

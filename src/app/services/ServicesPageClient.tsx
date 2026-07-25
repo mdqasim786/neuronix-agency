@@ -37,7 +37,7 @@ export default function ServicesPageClient() {
       <PageHero
         headline="Technology services built around real business goals."
         description="From customer-facing websites to internal automation systems, we design and build technology that improves how businesses operate, serve customers, and grow."
-        primaryCta={{ label: "Discuss Your Requirements", href: "/contact" }}
+        primaryCta={{ label: "Start Your Project", href: "/contact" }}
       />
 
       {/* Services Introduction */}
@@ -62,7 +62,7 @@ export default function ServicesPageClient() {
                 variants={cardVariants}
                 className={`grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center`}
               >
-                <div>
+                <div className={i % 2 !== 0 ? "lg:order-2" : ""}>
                   <span className="text-[#000000] font-semibold text-xs tracking-[0.2em] uppercase block mb-3">
                     Service 0{i + 1}
                   </span>
@@ -104,7 +104,7 @@ export default function ServicesPageClient() {
                   </div>
                 </div>
 
-                <div>
+                <div className={i % 2 !== 0 ? "lg:order-1" : ""}>
                   <div className="bg-[#000000] border border-[#FFFFFF]/10 rounded-2xl p-8">
                     <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#F7F2D4] to-[#E8DDB5] flex items-center justify-center text-[#000000] mb-6">
                       {(() => {

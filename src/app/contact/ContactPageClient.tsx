@@ -274,7 +274,7 @@ export default function ContactPageClient() {
                         Sending...
                       </>
                     ) : (
-                      "Send Project Brief"
+                      "Request Consultation"
                     )}
                   </button>
                 </form>
@@ -337,9 +337,10 @@ export default function ContactPageClient() {
                 key={item.step}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ scale: 1.05 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className={`${i % 2 === 0 ? "bg-[#000000] border-[#FFFFFF]/10" : "bg-white border-[#000000]/10"} border rounded-xl p-6 text-center`}
+                className={`${i % 2 === 0 ? "bg-[#000000] border-[#FFFFFF]/10" : "bg-white border-[#000000]/10"} border rounded-xl p-6 text-center cursor-default transition-shadow duration-300 hover:shadow-[0_0_30px_rgba(247,242,212,0.15)]`}
               >
                 <span className={`font-mono text-2xl font-bold ${i % 2 === 0 ? "text-[#FFFFFF]" : "text-[#000000]"} block mb-3`}>{item.step}</span>
                 <h3 className={`font-syne font-bold text-lg ${i % 2 === 0 ? "text-[#FFFFFF]" : "text-[#000000]"} mb-2`}>{item.title}</h3>
