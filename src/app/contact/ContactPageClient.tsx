@@ -287,7 +287,7 @@ export default function ContactPageClient() {
                   </div>
                   <h3 className="font-syne text-xl font-bold text-[#000000]">Thank You</h3>
                   <p className="text-sm text-[#6B7280]">
-                    Your project brief has been received. We review every inquiry personally and typically respond within one business day.
+                    Your project brief has been received. We review every inquiry personally and typically respond within 1 hour.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}

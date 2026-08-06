@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     title: "Neuronix Tech Labs | Web, AI and Automation Solutions",
     description:
       "A Pakistan-based technology agency building websites, applications, AI systems, and business automations for companies worldwide.",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Neuronix Tech Labs — Web, AI & Automation Solutions" }],
   },
 };
 

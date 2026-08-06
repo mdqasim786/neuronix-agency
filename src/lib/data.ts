@@ -19,25 +19,6 @@ export const navLinks = [
   { label: "Contact", href: "/contact" },
 ];
 
-export const socialLinks = [
-  {
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/company/Neuronixtechlabs",
-    icon: "linkedin",
-  },
-  {
-    label: "Instagram",
-    href: "https://instagram.com/Neuronixtechlabs",
-    icon: "instagram",
-  },
-  { label: "Email", href: `mailto:${siteConfig.email}`, icon: "email" },
-  {
-    label: "WhatsApp",
-    href: `https://wa.me/${siteConfig.phone.replace(/\s/g, "")}`,
-    icon: "whatsapp",
-  },
-];
-
 export const services = [
   {
     id: "web-app",
@@ -149,42 +130,6 @@ export const services = [
   },
 ];
 
-export const projects = [
-  {
-    name: "Exeton",
-    slug: "exeton",
-    category: "Web Development",
-    description:
-      "A comprehensive corporate technology platform with more than 40 responsive pages, built with React, TypeScript, and Tailwind CSS.",
-    role: "Frontend development, component architecture, Figma-to-code implementation",
-    technologies: ["React", "TypeScript", "Tailwind CSS", "Figma"],
-    scope: "40+ responsive pages from design to production",
-    image: null,
-  },
-  {
-    name: "LuminaAI",
-    slug: "lumina-ai",
-    category: "AI",
-    description:
-      "A modern conversational AI application featuring an intuitive chat interface, real-time API integrations, and a responsive frontend architecture.",
-    role: "Frontend development, API integration, UI architecture",
-    technologies: ["AI", "API Integration", "Responsive UI", "React"],
-    scope: "Production-ready conversational interface",
-    image: null,
-  },
-  {
-    name: "QuickBill",
-    slug: "quickbill",
-    category: "SaaS",
-    description:
-      "A SaaS business application with dashboard analytics, workflow management, and billing automation designed for speed and clarity.",
-    role: "Full-stack development, UX design, dashboard architecture",
-    technologies: ["SaaS", "Dashboard", "UX Design", "Full-stack"],
-    scope: "Live SaaS platform with dashboard and workflow features",
-    image: null,
-  },
-];
-
 const portfolioDomains = [
   "AI Products",
   "Automobile",
@@ -207,10 +152,29 @@ const portfolioNames: Record<string, string> = {
   "AI Products": "AI Powered Websites",
 };
 
+const portfolioTaglines: Record<string, string> = {
+  "AI Products": "AI-powered web experiences and intelligent platforms",
+  Automobile: "Modern web experiences for automotive brands and dealerships",
+  "Beauty and Skincare": "E-commerce and brand sites for beauty and skincare",
+  "E Commerce": "High-converting online stores and product platforms",
+  Education: "Learning platforms and institutional websites",
+  Finance: "Trust-driven financial and fintech web experiences",
+  "Fitness & Gym": "Membership, booking, and brand sites for fitness",
+  Food: "Menus, ordering, and brand experiences for food businesses",
+  "Hardware Tools": "Product-focused sites for hardware and tools brands",
+  Healthcare: "Patient-first healthcare and clinic websites",
+  "Law Firms": "Credible, conversion-focused law firm websites",
+  "Logistics & Transportation": "Tracking, booking, and logistics platforms",
+  "Real Estate": "Property listing and realtor platforms",
+  SaaS: "Scalable SaaS applications and dashboards",
+  "Travel & Tourism": "Booking-driven travel and tourism websites",
+};
+
 const portfolioFeatured: string[] = ["AI Products"];
 
 export const portfolio = portfolioDomains.map((name) => ({
   name: portfolioNames[name] ?? name,
+  tagline: portfolioTaglines[name] ?? "",
   featured: portfolioFeatured.includes(name),
   desktop: [1, 2, 3].map((n) => `/images/${name}/${n}.webp`),
   mobile: [1, 2, 3, 4, 5, 6].map((n) => `/images/${name}/mobile${n}.webp`),
@@ -280,70 +244,6 @@ export const processSteps = [
   { num: "05", title: "Support & Growth", desc: "We provide post-launch support, improvements, maintenance, and future development." },
 ];
 
-export const whyUsItems = [
-  {
-    title: "Founder-led execution",
-    desc: "Every project is directly managed by the person responsible for its strategy and delivery.",
-  },
-  {
-    title: "Business-first development",
-    desc: "Technology decisions are based on your business goals, user needs, and long-term growth.",
-  },
-  {
-    title: "AI-native workflows",
-    desc: "We use modern AI-assisted development processes to improve speed while maintaining code quality.",
-  },
-  {
-    title: "Clear communication",
-    desc: "Projects include transparent milestones, regular updates, and documented progress.",
-  },
-];
-
-export const values = [
-  {
-    title: "Clarity",
-    desc: "Straightforward communication, scope, timelines, and expectations.",
-  },
-  {
-    title: "Ownership",
-    desc: "Every project is treated with responsibility from planning to launch.",
-  },
-  {
-    title: "Practical Innovation",
-    desc: "Technology is selected because it solves a real problem, not because it is fashionable.",
-  },
-  {
-    title: "Quality",
-    desc: "Responsive interfaces, maintainable code, testing, and reliable implementation.",
-  },
-  {
-    title: "Long-Term Thinking",
-    desc: "Solutions are designed with future growth, maintenance, and expansion in mind.",
-  },
-];
-
-export const engagementModels = [
-  {
-    title: "Project-Based",
-    desc: "Best for clearly defined websites, applications, or automation systems with fixed scope and timeline.",
-  },
-  {
-    title: "Ongoing Development",
-    desc: "Best for businesses requiring continuous improvements, feature development, and iteration.",
-  },
-  {
-    title: "Technical Partnership",
-    desc: "Best for companies needing long-term support across software, AI, and automation.",
-  },
-];
-
-export const techCapabilities = {
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  backend: ["Node.js", "Express", "MongoDB", "PostgreSQL", "APIs"],
-  ai: ["AI APIs", "FastAPI", "Make", "Zapier", "Workflow automation"],
-  devops: ["GitHub", "Vercel", "Railway", "Render", "Supabase"],
-};
-
 export const pricingPlans = [
   {
     name: "Starter Website",
@@ -386,31 +286,3 @@ export const pricingPlans = [
     ],
   },
 ];
-
-export const metadataConfig = {
-  home: {
-    title: "Neuronix Tech Labs | Web, AI and Automation Solutions",
-    description:
-      "A Pakistan-based technology agency building websites, applications, AI systems, and business automations for companies worldwide.",
-  },
-  services: {
-    title: "Services | Neuronix Tech Labs",
-    description:
-      "Web and app development, SEO optimization, AI systems development, and AI business automation services for Pakistani and international businesses.",
-  },
-  work: {
-    title: "Selected Work | Neuronix Tech Labs",
-    description:
-      "Explore selected websites, applications, AI products, and digital systems built by Neuronix Tech Labs.",
-  },
-  about: {
-    title: "About | Neuronix Tech Labs",
-    description:
-      "A founder-led Pakistan-based technology agency building modern digital products for clients worldwide.",
-  },
-  contact: {
-    title: "Start a Project | Neuronix Tech Labs",
-    description:
-      "Start your project with Neuronix Tech Labs. Tell us what you are building and we will recommend the most practical technical approach.",
-  },
-};

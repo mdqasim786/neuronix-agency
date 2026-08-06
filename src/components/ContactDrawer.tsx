@@ -79,7 +79,7 @@ export default function ContactDrawer() {
                   {!submitted ? (
                     <div className="space-y-5">
                       <p className="text-[#000000]/75 text-sm">
-                        Tell us about your project and we&apos;ll get back to you within 24 hours with a custom proposal.
+                        Tell us about your project and we&apos;ll get back to you within 1 hour with a custom proposal.
                       </p>
 
                       <form onSubmit={handleSubmit} className="space-y-4">
@@ -214,7 +214,7 @@ export default function ContactDrawer() {
                       </h3>
                       <p className="text-sm text-[#000000]/80 leading-relaxed">
                         Thank you for reaching out. Our team will review your
-                        project details and get back to you within 24 hours.
+                        project details and get back to you within 1 hour.
                       </p>
                       <button
                         onClick={resetForm}

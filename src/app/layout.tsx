@@ -4,6 +4,7 @@ import { DrawerProvider } from "@/lib/DrawerContext";
 import ContactDrawer from "@/components/ContactDrawer";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import "./globals.css";
 
 const syne = Syne({
@@ -39,6 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Neuronix Tech Labs",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Neuronix Tech Labs — Web, AI & Automation Solutions" }],
   },
   robots: "index, follow",
   metadataBase: new URL("https://Neuronixtechlabs.io"),
@@ -65,8 +67,8 @@ export default function RootLayout({
           <Navbar />
           <main>{children}</main>
           <Footer />
+          <WhatsAppButton />
         </DrawerProvider>
-        <script src="//code.tidio.co/12sifj9ymt9si0gjycbfqofuzsac5k8s.js" async />
       </body>
     </html>
   );

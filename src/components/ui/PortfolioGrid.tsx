@@ -59,7 +59,7 @@ export default function PortfolioGrid() {
             }`}
           >
             <div className="p-5 flex flex-col flex-1">
-              <div className="flex items-center justify-between mb-4">
+              <div className="flex items-center justify-between mb-1">
                 <h3
                   className={`font-syne font-bold text-lg ${domain.featured ? "text-[#F7F2D4]" : "text-[#000000]"}`}
                 >
@@ -71,6 +71,15 @@ export default function PortfolioGrid() {
                   </span>
                 )}
               </div>
+              {domain.tagline && (
+                <p
+                  className={`text-xs leading-relaxed mb-4 ${
+                    domain.featured ? "text-[#9CA3AF]" : "text-[#6B7280]"
+                  }`}
+                >
+                  {domain.tagline}
+                </p>
+              )}
 
               <div className="hidden md:grid grid-cols-3 gap-2">
                 {domain.desktop.map((src) => (

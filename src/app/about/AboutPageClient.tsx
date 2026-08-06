@@ -69,13 +69,15 @@ export default function AboutPageClient() {
 
             <div className="relative z-10 grid grid-cols-3 gap-8 pt-6 border-t border-[#FFFFFF]/10 mx-auto" style={{ maxWidth: "28rem" }}>
               {[
-                { number: "50+", label: "Projects" },
+                { number: "50+", label: "Projects", href: "/work" },
                 { number: "5+", label: "Years" },
-                { number: "98%", label: "Satisfaction" },
+                { number: "20+", label: "Hours Automated / Week" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
-                  <span className="font-syne text-2xl md:text-3xl font-bold text-[#F7F2D4]">{stat.number}</span>
-                  <p className="text-[#9CA3AF] text-sm mt-1">{stat.label}</p>
+                  <a href={stat.href} className="block">
+                    <span className="font-syne text-2xl md:text-3xl font-bold text-[#F7F2D4]">{stat.number}</span>
+                    <p className="text-[#9CA3AF] text-sm mt-1">{stat.label}</p>
+                  </a>
                 </div>
               ))}
             </div>

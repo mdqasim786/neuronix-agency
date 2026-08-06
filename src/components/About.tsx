@@ -63,13 +63,18 @@ export default function About() {
 
             <div className="space-y-4 mb-8">
               {[
-                { label: "Projects Delivered", value: 50, suffix: "+" },
+                { label: "Projects Delivered", value: 50, suffix: "+", href: "/work" },
                 { label: "Years of Experience", value: 5, suffix: "+" },
-                { label: "Client Satisfaction", value: 98, suffix: "%" },
               ].map((stat) => (
                 <div key={stat.label} className="flex items-center gap-3">
                   <Counter target={stat.value} suffix={stat.suffix} />
-                  <span className="text-[#6B7280] text-sm">{stat.label}</span>
+                  {stat.href ? (
+                    <Link href={stat.href} className="text-[#6B7280] text-sm hover:text-[#000000] transition-colors">
+                      {stat.label}
+                    </Link>
+                  ) : (
+                    <span className="text-[#6B7280] text-sm">{stat.label}</span>
+                  )}
                 </div>
               ))}
             </div>

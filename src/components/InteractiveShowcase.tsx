@@ -119,7 +119,7 @@ export default function InteractiveShowcase() {
                       Send Project Inquiry
                       <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
                     </button>
-                    <span className="text-[11px] text-[#9CA3AF] block sm:inline">Typical reply time: <strong>under 12 hours</strong></span>
+                    <span className="text-[11px] text-[#9CA3AF] block sm:inline">Typical reply time: <strong>within 1 hour</strong></span>
                   </div>
                   <p className="text-xs text-[#6B7280] leading-relaxed max-w-xs md:text-right">
                     No complicated onboarding. We will review your selections and email a scoping blueprint.
@@ -143,7 +143,7 @@ export default function InteractiveShowcase() {
               <p className="text-[#9CA3AF] text-sm md:text-base leading-relaxed">
                 Thank you, <strong className="text-white">{name}</strong>. We&apos;ve logged your request regarding a{" "}
                 <span className="text-[#F7F2D4] font-semibold">{service === "web-app" ? "Web App" : service === "ai-system" ? "AI Integration" : service === "automation" ? "Process Automation" : "SEO platform"}</span>. 
-                Our team will reach out to you at <span className="text-white underline">{email}</span> within 12 hours with a custom scoping document.
+                Our team will reach out to you at <span className="text-white underline">{email}</span> within 1 hour with a custom scoping document.
               </p>
               <div className="pt-4">
                 <button

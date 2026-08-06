@@ -36,7 +36,7 @@ export default function Testimonials() {
                 className="flex-shrink-0 w-[350px] md:w-[400px] bg-white border border-[#000000]/10 rounded-xl px-6 md:px-8 pt-5 pb-3"
               >
                 <img
-                  src={`/clients/client${idx}.png`}
+                  src={`/clients/client${idx}.webp`}
                   alt={t.company}
                   className="w-28 h-24 object-contain mb-4"
                 />
