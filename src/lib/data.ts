@@ -185,6 +185,37 @@ export const projects = [
   },
 ];
 
+const portfolioDomains = [
+  "AI Products",
+  "Automobile",
+  "Beauty and Skincare",
+  "E Commerce",
+  "Education",
+  "Finance",
+  "Fitness & Gym",
+  "Food",
+  "Hardware Tools",
+  "Healthcare",
+  "Law Firms",
+  "Logistics & Transportation",
+  "Real Estate",
+  "SaaS",
+  "Travel & Tourism",
+];
+
+const portfolioNames: Record<string, string> = {
+  "AI Products": "AI Powered Websites",
+};
+
+const portfolioFeatured: string[] = ["AI Products"];
+
+export const portfolio = portfolioDomains.map((name) => ({
+  name: portfolioNames[name] ?? name,
+  featured: portfolioFeatured.includes(name),
+  desktop: [1, 2, 3].map((n) => `/images/${name}/${n}.webp`),
+  mobile: [1, 2, 3, 4, 5, 6].map((n) => `/images/${name}/mobile${n}.webp`),
+}));
+
 export const testimonials = [
   {
     name: "Ahmed Raza",
