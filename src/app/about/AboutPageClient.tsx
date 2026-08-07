@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import PageHero from "@/components/ui/PageHero";
 import Container from "@/components/ui/Container";
-import SectionCTA from "@/components/ui/SectionCTA";
 import { siteConfig } from "@/lib/data";
 
 export default function AboutPageClient() {
@@ -12,6 +11,7 @@ export default function AboutPageClient() {
       <PageHero
         headline="Built in Pakistan. Built for the World."
         description="We combine local understanding, global development standards, and modern technology to help businesses build better digital products and systems."
+        image="/images/about-hero.webp"
       />
 
       {/* Agency Story */}
@@ -123,12 +123,6 @@ export default function AboutPageClient() {
           </div>
         </Container>
       </section>
-
-      <SectionCTA
-        headline="Looking for a hands-on technology partner?"
-        description="Let us discuss your project, goals, and how we can help you move forward."
-        primaryCta={{ label: "Start a Conversation", href: "/contact" }}
-      />
     </>
   );
 }

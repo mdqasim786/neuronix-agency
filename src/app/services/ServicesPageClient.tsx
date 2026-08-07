@@ -38,6 +38,7 @@ export default function ServicesPageClient() {
         headline="Technology services built around real business goals."
         description="From customer-facing websites to internal automation systems, we design and build technology that improves how businesses operate, serve customers, and grow."
         primaryCta={{ label: "Start Your Project", href: "/contact" }}
+        image="/images/services-hero.webp"
       />
 
       {/* Services Introduction */}
@@ -292,6 +293,7 @@ export default function ServicesPageClient() {
         headline="Not sure which service fits your needs?"
         description="Share your goals and current challenges. We will recommend the most practical technical approach."
         primaryCta={{ label: "Talk About Your Project", href: "/contact" }}
+        image="/images/services-cta.webp"
       />
     </>
   );

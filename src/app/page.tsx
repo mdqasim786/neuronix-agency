@@ -32,6 +32,7 @@ export default function Home() {
         description="Tell us what you are building, where you need support, and what outcome you want to achieve."
         primaryCta={{ label: "Start a Project", href: "/contact" }}
         secondaryCta={{ label: "Explore Our Services", href: "/services" }}
+        image="/images/home-cta.webp"
       />
       <FAQ max={5} />
     </>

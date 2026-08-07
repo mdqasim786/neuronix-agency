@@ -10,11 +10,15 @@ export default function PortfolioGrid() {
   const [page, setPage] = useState(1);
   const [lightbox, setLightbox] = useState<{ domain: string; images: string[]; index: number } | null>(null);
   const gridRef = useRef<HTMLDivElement>(null);
+  const lastPageRef = useRef(1);
   const totalPages = Math.ceil(portfolio.length / PER_PAGE);
   const items = portfolio.slice((page - 1) * PER_PAGE, page * PER_PAGE);
 
   useEffect(() => {
-    gridRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (lastPageRef.current !== page) {
+      lastPageRef.current = page;
+      gridRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }, [page]);
 
   useEffect(() => {

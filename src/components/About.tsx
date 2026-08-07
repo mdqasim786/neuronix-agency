@@ -98,7 +98,7 @@ export default function About() {
             className="relative"
           >
             <div className="aspect-[3/4] rounded-2xl overflow-hidden">
-              <img src="/aboutus.webp" alt="About Neuronix Tech Labs" className="w-full h-full object-cover" loading="lazy" />
+              <img src="/images/home-about.webp" alt="About Neuronix Tech Labs" className="w-full h-full object-cover" loading="lazy" />
             </div>
             <div className="absolute -bottom-4 -right-4 w-32 h-32 rounded-2xl bg-[#000000] flex items-center justify-center text-[#F7F2D4] font-syne font-bold text-sm p-4 text-center leading-tight">
               Pakistan-based

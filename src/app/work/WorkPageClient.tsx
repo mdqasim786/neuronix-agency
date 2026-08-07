@@ -12,6 +12,7 @@ export default function WorkPageClient() {
       <PageHero
         headline="Work designed to solve real problems."
         description="Explore selected websites, applications, AI products, and digital systems built across different technologies and business needs."
+        image="/images/work-hero.webp"
       />
 
       <section className="relative py-24 md:py-28 overflow-hidden bg-white">

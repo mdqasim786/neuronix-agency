@@ -46,6 +46,7 @@ export default function ContactPageClient() {
       <PageHero
         headline="Let us build something useful."
         description="Tell us what you are building, the problem you want to solve, and where you need technical support."
+        image="/images/contact-hero.webp"
       />
 
       <section className="relative py-24 md:py-28 overflow-hidden bg-[#F9F9F9]">

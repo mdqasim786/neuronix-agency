@@ -1,6 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useRef } from "react";
+import { motion, useScroll, useTransform } from "framer-motion";
 import Link from "next/link";
 
 interface SectionCTAProps {
@@ -9,6 +10,7 @@ interface SectionCTAProps {
   primaryCta: { label: string; href: string };
   secondaryCta?: { label: string; href: string };
   className?: string;
+  image?: string;
 }
 
 export default function SectionCTA({
@@ -17,11 +19,24 @@ export default function SectionCTA({
   primaryCta,
   secondaryCta,
   className = "",
+  image,
 }: SectionCTAProps) {
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
+  const y = useTransform(scrollYProgress, [0, 1], ["-25%", "0%"]);
+
   return (
-    <section className={`relative py-24 md:py-28 overflow-hidden bg-[#000000] ${className}`}>
-      <div className="absolute inset-0 bg-gradient-to-br from-[#000000] via-[#1A1A1A] to-[#000000]" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-[#F7F2D4]/10 pointer-events-none" />
+    <section ref={ref} className={`relative py-24 md:py-28 overflow-hidden bg-[#000000] ${className}`}>
+      {image && (
+        <motion.img
+          src={image}
+          alt={headline}
+          style={{ y, scale: 1.6 }}
+          className="absolute inset-0 w-full h-full object-cover object-bottom"
+        />
+      )}
+      <div className="absolute inset-0 bg-[#000000]/40" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#000000]/60 via-[#1A1A1A]/40 to-[#000000]/60" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         <motion.div

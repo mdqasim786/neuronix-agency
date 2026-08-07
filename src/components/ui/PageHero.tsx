@@ -7,14 +7,15 @@ interface PageHeroProps {
   subheadline?: string;
   description: string;
   primaryCta?: { label: string; href: string };
+  image?: string;
 }
 
-export default function PageHero({ headline, subheadline, description, primaryCta }: PageHeroProps) {
+export default function PageHero({ headline, subheadline, description, primaryCta, image }: PageHeroProps) {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden bg-[#000000] -mt-24">
-      <div className="absolute inset-0 bg-gradient-to-br from-[#000000] via-[#1A1A1A] to-[#000000]" />
-      <div className="absolute top-0 left-1/4 w-[600px] h-[600px] rounded-full bg-[#F7F2D4]/10 pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] rounded-full bg-[#F7F2D4]/10 pointer-events-none" />
+      {image && <img src={image} alt={headline} className="absolute inset-0 w-full h-full object-cover" />}
+      <div className="absolute inset-0 bg-[#000000]/60" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#000000]/80 via-[#1A1A1A]/60 to-[#000000]/80" />
 
       <div className="w-full max-w-6xl mx-auto px-6 relative z-10 pt-24">
         <motion.div
