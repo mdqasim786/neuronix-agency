@@ -43,7 +43,7 @@ export default function CareersPageClient() {
       <PageHero
         headline="Do your best work here."
         description="Join a small, founder-led team building websites, applications, AI systems, and automations for businesses around the world."
-        image="/images/services-hero.webp"
+        image="/images/career-hero.webp"
       />
 
       <section className="relative py-24 md:py-28 overflow-hidden bg-white">
