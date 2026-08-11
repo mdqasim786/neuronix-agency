@@ -10,7 +10,7 @@ const sections = [
   },
   {
     title: "How We Use Your Information",
-    content: "The information we collect is used to respond to your inquiries, provide our services, improve our website and offerings, send relevant communications about our services, and comply with legal obligations. We do not sell your personal information to third parties.",
+    content: "The information we collect is used to respond to your inquiries, deliver our solutions, improve our website and offerings, send relevant communications about our work, and comply with legal obligations. We do not sell your personal information to third parties.",
   },
   {
     title: "Data Protection",

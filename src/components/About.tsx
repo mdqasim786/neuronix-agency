@@ -58,7 +58,7 @@ export default function About() {
               <span className="text-[#000000]">Built for the World.</span>
             </h2>
             <p className="text-[#6B7280] text-base md:text-lg leading-relaxed mb-8">
-              We are a Pakistan-based technology agency helping businesses turn ideas into high-performing digital products. From websites and applications to AI systems and business automation, every solution is designed around real business goals.
+              We are a Pakistan-based technology company helping businesses turn ideas into high-performing digital products. From websites and applications to AI systems and business automation, every solution is designed around real business goals.
             </p>
 
             <div className="space-y-4 mb-8">

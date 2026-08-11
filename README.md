@@ -6,7 +6,7 @@ Official website of NeuroniX Tech Labs.
 
 ## About
 
-NeuroniX Tech Labs is a technology agency building modern websites, AI systems, automation solutions, and scalable digital products.
+NeuroniX Tech Labs is a technology company building modern websites, AI systems, automation solutions, and scalable digital products.
 
 ---
 
@@ -20,7 +20,7 @@ NeuroniX Tech Labs is a technology agency building modern websites, AI systems, 
 • Mobile First
 • Contact Form
 • Pricing Section
-• Services
+• Solutions
 • Testimonials
 
 ---

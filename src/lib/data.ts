@@ -14,7 +14,7 @@ export const siteConfig = {
 export const navLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Services", href: "/services" },
+  { label: "Solutions", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "Contact", href: "/contact" },
   { label: "Careers", href: "/careers" },
@@ -186,7 +186,7 @@ export const testimonials = [
     name: "Ahmed Raza",
     company: "TechVentures PK",
     heading: "Game-changer for our business.",
-    body: "We were struggling with our online presence until Neuronix stepped in. Their AI-driven SEO strategy doubled our organic traffic in just 8 weeks. The team truly understands the local market while delivering global standards. Highly recommend their services to any business looking to scale.",
+    body: "We were struggling with our online presence until Neuronix stepped in. Their AI-driven SEO strategy doubled our organic traffic in just 8 weeks. The team truly understands the local market while delivering global standards. Highly recommend their expertise to any business looking to scale.",
   },
   {
     name: "Fatima Khan",

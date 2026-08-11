@@ -35,18 +35,18 @@ export default function ServicesPageClient() {
   return (
     <>
       <PageHero
-        headline="Technology services built around real business goals."
+        headline="Technology solutions built around real business goals."
         description="From customer-facing websites to internal automation systems, we design and build technology that improves how businesses operate, serve customers, and grow."
         primaryCta={{ label: "Start Your Project", href: "/contact" }}
         image="/images/services-hero.webp"
       />
 
-      {/* Services Introduction */}
+      {/* Solutions Introduction */}
       <section className="relative py-24 md:py-28 overflow-hidden bg-white">
         <Container>
           <SectionHeading
             label="What We Build"
-            title="Our Services"
+            title="Our Solutions"
             description="From websites to AI systems — we build digital products that help businesses operate, grow, and compete."
           />
 
@@ -65,7 +65,7 @@ export default function ServicesPageClient() {
               >
                 <div className={i % 2 !== 0 ? "lg:order-2" : ""}>
                   <span className="text-[#000000] font-semibold text-xs tracking-[0.2em] uppercase block mb-3">
-                    Service 0{i + 1}
+                    Solution 0{i + 1}
                   </span>
                   <h2 className="font-syne text-[clamp(24px,3.5vw,36px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#000000] mb-4">
                     {service.title}
@@ -290,7 +290,7 @@ export default function ServicesPageClient() {
       </section>
 
       <SectionCTA
-        headline="Not sure which service fits your needs?"
+        headline="Not sure which solution fits your needs?"
         description="Share your goals and current challenges. We will recommend the most practical technical approach."
         primaryCta={{ label: "Talk About Your Project", href: "/contact" }}
         image="/images/services-cta.webp"

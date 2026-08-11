@@ -124,7 +124,7 @@ export default function ContactDrawer() {
                             What do you need?
                           </label>
                           <select className="mt-1 w-full rounded-xl bg-[#FFFFFF] border border-[#000000]/10 focus:border-[#F7F2D4]/50 focus:ring-1 focus:ring-[#F7F2D4]/20 text-[#000000] px-4 py-2.5 text-sm transition-all outline-none">
-                            <option value="">Select a service</option>
+                            <option value="">Select a solution</option>
                             <option value="web">Web & App Development</option>
                             <option value="seo">SEO Optimization</option>
                             <option value="ai-systems">AI Systems Development</option>

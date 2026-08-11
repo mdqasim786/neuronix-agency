@@ -16,7 +16,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
           >
             <span className="inline-block font-semibold text-xs tracking-[0.25em] uppercase text-[#FFFFFF] mb-6 px-4 py-1.5 border border-[#FFFFFF]/30 rounded-full">
-              Pakistan-based Technology Agency
+              Pakistan-based Technology Company
             </span>
           </motion.div>
 

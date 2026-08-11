@@ -43,7 +43,7 @@ export default function Services() {
             What We Build
           </span>
           <h2 className="font-syne text-[clamp(28px,4.5vw,48px)] font-bold tracking-[-0.03em] leading-[1.1] text-[#000000] mb-4">
-            Our Services
+            Our Solutions
           </h2>
           <p className="text-[#6B7280] text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
             From websites to AI systems — we build digital products that help businesses operate, grow, and compete.
@@ -102,7 +102,7 @@ export default function Services() {
                   href="/services"
                   className="text-xs font-semibold uppercase tracking-wider text-[#9CA3AF] hover:text-[#FFFFFF] transition-colors inline-flex items-center gap-1.5"
                 >
-                  Explore Service
+                  Explore Solution
                   <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
@@ -123,7 +123,7 @@ export default function Services() {
             href="/services"
             className="text-xs font-semibold uppercase tracking-wider text-[#6B7280] hover:text-[#000000] transition-colors inline-flex items-center gap-1.5"
           >
-            Explore All Services &rarr;
+            Explore All Solutions &rarr;
           </Link>
         </motion.div>
       </div>

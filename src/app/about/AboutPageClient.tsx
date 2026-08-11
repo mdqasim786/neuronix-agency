@@ -14,7 +14,7 @@ export default function AboutPageClient() {
         image="/images/about-hero.webp"
       />
 
-      {/* Agency Story */}
+      {/* Company Story */}
       <section className="relative py-24 md:py-28 overflow-hidden bg-white">
         <Container>
           <div className="max-w-3xl mx-auto">

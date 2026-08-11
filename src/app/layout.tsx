@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     template: "%s | Neuronix Tech Labs",
   },
   description:
-    "Pakistan-based technology agency building websites, applications, AI systems, and business automations for companies worldwide.",
+    "Pakistan-based technology company building websites, applications, AI systems, and business automations for companies worldwide.",
   keywords:
-    "web development pakistan, ai agency, app development pakistan, seo agency pakistan, ai automation, Neuronix Tech Labs, software house pakistan",
+    "web development pakistan, ai systems pakistan, app development pakistan, seo solutions pakistan, ai automation, Neuronix Tech Labs, software house pakistan, software company pakistan",
   openGraph: {
     type: "website",
     locale: "en_US",

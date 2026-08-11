@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import ServicesPageClient from "./ServicesPageClient";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Solutions",
   description:
-    "Web and app development, SEO optimization, AI systems development, and AI business automation services for Pakistani and international businesses.",
+    "Web and app development, SEO optimization, AI systems development, and AI business automation solutions for Pakistani and international businesses.",
   openGraph: {
-    title: "Services | Neuronix Tech Labs",
+    title: "Solutions | Neuronix Tech Labs",
     description:
-      "Web and app development, SEO optimization, AI systems development, and AI business automation services for Pakistani and international businesses.",
+      "Web and app development, SEO optimization, AI systems development, and AI business automation solutions for Pakistani and international businesses.",
   },
 };
 

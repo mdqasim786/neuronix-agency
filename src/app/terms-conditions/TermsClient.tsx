@@ -6,11 +6,11 @@ import PageHero from "@/components/ui/PageHero";
 const sections = [
   {
     title: "Acceptance of Terms",
-    content: "By accessing or using the Neuronix Tech Labs website and services, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you should not use our website or services.",
+    content: "By accessing or using the Neuronix Tech Labs website and solutions, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you should not use our website or solutions.",
   },
   {
-    title: "Services Description",
-    content: "Neuronix Tech Labs provides web development, application development, AI systems, automation, and related digital services. The specific scope, deliverables, timeline, and pricing for each project are outlined in a separate proposal or agreement signed by both parties.",
+    title: "Solutions Description",
+    content: "Neuronix Tech Labs provides web development, application development, AI systems, automation, and related technology solutions. The specific scope, deliverables, timeline, and pricing for each project are outlined in a separate proposal or agreement signed by both parties.",
   },
   {
     title: "Project Terms",
@@ -30,7 +30,7 @@ const sections = [
   },
   {
     title: "Limitation of Liability",
-    content: "Neuronix Tech Labs shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our services or website. Our total liability for any claim is limited to the amount paid by the client for the specific project giving rise to the claim.",
+    content: "Neuronix Tech Labs shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of our solutions or website. Our total liability for any claim is limited to the amount paid by the client for the specific project giving rise to the claim.",
   },
   {
     title: "Website Usage",
@@ -42,7 +42,7 @@ const sections = [
   },
   {
     title: "Changes to Terms",
-    content: "We reserve the right to modify these Terms and Conditions at any time. Changes will be posted on this page with the updated effective date. Continued use of our services after changes constitutes acceptance of the new terms.",
+    content: "We reserve the right to modify these Terms and Conditions at any time. Changes will be posted on this page with the updated effective date. Continued use of our solutions after changes constitutes acceptance of the new terms.",
   },
   {
     title: "Governing Law",
@@ -59,7 +59,7 @@ export default function TermsClient() {
     <>
       <PageHero
         headline="Terms & Conditions"
-        description="The terms governing our services and your use of our website."
+        description="The terms governing our solutions and your use of our website."
       />
 
       <section className="relative py-24 md:py-28 overflow-hidden bg-white">
